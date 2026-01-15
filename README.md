@@ -16,17 +16,20 @@ A backend social platform with authentication, permissions, and relational data 
 
 - 🔗 Repo: https://github.com/TytheITGuy/portfolio-social-media
 
-- <b>Active Directory</b>
-  - [Active Directory: Preparing Infrastructure In Azure](https://github.com/TytheITGuy/infrastructure-in-azure)
-  - [Active Directory: Deploying Active Directory In Azure](https://github.com/TytheITGuy/deploying-active-directory)
-  - [Active Directory: Creating Users, Group Policy, Managing Accounts In Azure ](https://github.com/TytheITGuy/creating-users-group-policy-managing-accounts-in-azure)
+---
 
-- <b>osTicket (Help Desk Ticketing System)</b>
-  - [osTicket: Prerequisites and Installation](https://github.com/TytheITGuy/osticket-prereqs)
-  - [osTicket: Post-Installation Configuration](https://github.com/TytheITGuy/post-install-config)
-  - [osTicket: Ticket Lifecycle Examples](https://github.com/TytheITGuy/ticket-lifecycle)
+### 🔹 Little Lemon Restaurant API
+A restaurant ordering and reservation system built as a production-style REST API.
 
- 
+**Tech:** Python, Django, DRF, MySQL  
+**Features:**
+- Menu & category management
+- Orders & carts
+- Role-based access
+- API testing
+- Clean documentation
+
+ - 🔗 Repo: https://github.com/TytheITGuy/LittleLemon
 
 <h2>🤳Connect with me:</h2>
 
