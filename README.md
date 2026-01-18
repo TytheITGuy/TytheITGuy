@@ -34,8 +34,8 @@ A restaurant ordering and reservation system built as a production-style REST AP
 <h2>🤳Connect with me:</h2>
 
 
-[<img align="left" alt="Tyler | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[![LinkedIn](https://img.icons8.com/ios-filled/36/ffffff/linkedin.png)](https://www.linkedin.com/in/tyler-c-literski/)
 
 
 
-[linkedin]: https://linkedin.com/in/tyler-c-literski
+
