@@ -31,6 +31,18 @@ A restaurant ordering and reservation system built as a production-style REST AP
 
  - 🔗 Repo: https://github.com/TytheITGuy/LittleLemon
 
+
+## 🛠 Tech Stack
+
+- Languages: Python, SQL, JavaScript (basic)
+- Backend: Django, Django REST Framework
+- Auth: JWT, Session Auth
+- Databases: SQLite, MySQL
+- Tools: Git, GitHub, Postman, Insomnia
+- OS / IT: Windows, Linux, Active Directory
+
+
+
 <h2>🤳Connect with me:</h2>
 
 
