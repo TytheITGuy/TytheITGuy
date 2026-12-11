@@ -34,10 +34,10 @@ A gamified habit tracker built with vanilla JavaScript — complete daily habits
 
 ## 🛠 Tech Stack
 
-- Languages: Python, SQL, JavaScript (basic)
+- Languages: Python, SQL, JavaScript (DOM manipulation, localStorage)
 - Backend: Django, Django REST Framework
-- Auth: JWT, Session Auth
-- Databases: SQLite, MySQL
+- Auth: JWT, Token Authentication
+- Databases: SQLite
 - Tools: Git, GitHub, Postman, Insomnia
 - OS / IT: Windows, Linux, Active Directory
 
