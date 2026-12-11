@@ -18,18 +18,18 @@ A backend social platform with authentication, permissions, and relational data 
 
 ---
 
-### 🔹 Little Lemon Restaurant API
-A restaurant ordering and reservation system built as a production-style REST API.
+### 🔹 Real Life Skill Sheet (Habit Tracker)
+A gamified habit tracker built with vanilla JavaScript — complete daily habits to earn XP, level up, and keep a weekly streak going.
 
-**Tech:** Python, Django, DRF, MySQL  
+**Tech:** HTML, CSS, JavaScript (vanilla — no frameworks)  
 **Features:**
-- Menu & category management
-- Orders & carts
-- Role-based access
-- API testing
-- Clean documentation
+- XP and leveling system with daily/monthly totals
+- Weekly check-in streak tracker
+- Progress saved automatically via localStorage
+- Live, playable demo
 
- - 🔗 Repo: https://github.com/TytheITGuy/LittleLemon
+- 🔗 Repo: https://github.com/TytheITGuy/skill-sheet
+- 🎮 Live demo: https://TytheITGuy.github.io/skill-sheet/
 
 
 ## 🛠 Tech Stack
