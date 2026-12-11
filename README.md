@@ -1,6 +1,6 @@
 <h1>Hi, I'm Tyler, a <a href="https://linkedin.com/in/tyler-c-literski">Junior Backend / Full-Stack Developer</a>☺</h1>
 
-<h2>👨‍💻 Back-End Developer Projects:</h2>
+<h2>👨‍💻 Featured Projects:</h2>
 
 
 ### 🔹 Social Media REST API (Django + DRF)
